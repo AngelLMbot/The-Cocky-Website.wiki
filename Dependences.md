@@ -30,4 +30,5 @@
 ### Cron Execution
 `$ crontab -e`
 Add at the end of the file:
+
 `0,15,30,45 * * * * python CockyWebRepoPATH/CockyWeb.py`
